@@ -1,0 +1,15 @@
+fastapi>=0.115,<1
+uvicorn
+python-multipart
+sherpa-onnx==2.0.4
+numpy>=2.2,<2.4
+scipy
+soundfile==0.13.1
+safetensors
+einops
+rotary-embedding-torch
+tqdm
+pyyaml
+huggingface-hub
+pywebview==6.2.1
+qrcode==8.3.1
